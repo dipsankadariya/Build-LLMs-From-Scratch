@@ -33,6 +33,7 @@ env/
 
 # GPT-2 downloaded weights
 04- Pretraining/gpt2/
+05-Finetuning/gpt2/
 
 
 # ==========================
@@ -75,3 +76,7 @@ desktop.ini
 # Dataset folders
 data/
 datasets/
+
+# Downloaded SMS spam dataset
+05-Finetuning/sms_spam_collection/
+05-Finetuning/sms_spam_collection.zip
